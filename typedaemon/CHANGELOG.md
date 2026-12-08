@@ -1,19 +1,23 @@
-## 0.6.0
+## 0.7.0
 
-- 912c034 bump version
-- 8de9fe3 Merge branch 'config-reload-watch' into 'master'
-- 24e69ce Merge branch 'resumable-transformer-fixes' into 'master'
-- eecebb4 config: survive atomic saves in file watcher; add dashboard Reload Config
-- d1b0e65 resumable: address code review
-- 4378991 resumable: bounded suspend wait, partial save, named failure reasons (td-639)
-- f5a5b7e hoist: per-iteration envs for loop bindings captured by closures (td-8tr)
-- c2b9507 visit: leave nested async fns inside resumable bodies as plain async (td-epy)
-- c85f5fe resumable: preserve aliasing/cycles across the persisted executor frame (td-5et)
-- 83b3cf2 emit: support ??, spread, templates, optional chains containing await (td-j9y, td-y9x, td-x5k, td-m63)
-- 72d8c0e emit: support for-of / for-await-of containing await (td-20n)
-- 90ff4ce emit: support optional and destructured catch bindings (td-0gb, td-pmb)
-- 23193be hoist: rewrite only references to the resumable fn's own bindings (td-lu4)
-- 2f761bf visit: support destructured/default/rest method params (td-6is)
-- 1342bcb hoist: don't rewrite non-reference identifiers (keys, labels, shorthand) (td-1im)
-- 6bd8062 hoist: support destructured var declarations (td-ak1)
-- 114cdd6 test: resumable transformer emit/hoist coverage
+- af7b9bf bump version
+- b4f699b Merge branch 'fix/sandbox-setinterval-cleanup' into 'master'
+- 336dbb2 Fix sandbox setInterval leaking past app shutdown
+- 2a63bcd fix CI
+- 8ee8dd5 Merge branch 'fix/input-helper-existence' into 'master'
+- 715f6da input helpers: decide existence from HA's helper collection, not state
+- 7b3be39 Merge pull request #8 from Matchlighter/claude/sensor-non-numeric-state-class
+- ab40406 Sensor: omit default state_class for non-numeric device classes
+- 352daae Merge pull request #5 from Matchlighter/claude/zen-thompson-8htkki-start-app
+- 8845b03 Merge pull request #6 from Matchlighter/claude/sleepy-allen-8asit9
+- 91121c1 Merge pull request #4 from Matchlighter/claude/zen-thompson-8htkki
+- 81cd5e4 Merge branch 'master' into claude/sleepy-allen-8asit9
+- dda3684 Merge branch 'master' into claude/zen-thompson-8htkki-start-app
+- 26e47c0 Merge branch 'master' into claude/zen-thompson-8htkki
+- 49b7215 Merge pull request #7 from Matchlighter/claude/ci-workflow
+- 3529c02 Move CI workflow to its own PR
+- 83a3a27 Add PR CI workflow (typecheck + tests, least-privilege)
+- e67ae7c Add PR CI workflow (typecheck + tests, least-privilege)
+- 6bd006b startApplication(id, config): start an app that is not in the config file
+- c2000d1 Disable synchronous host APIs in app code by default
+- 980744f Host packages: load packages matched by hosted_modules in the host
