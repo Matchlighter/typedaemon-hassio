@@ -1,23 +1,7 @@
-## 0.7.0
+## 0.7.1
 
-- af7b9bf bump version
-- b4f699b Merge branch 'fix/sandbox-setinterval-cleanup' into 'master'
-- 336dbb2 Fix sandbox setInterval leaking past app shutdown
-- 2a63bcd fix CI
-- 8ee8dd5 Merge branch 'fix/input-helper-existence' into 'master'
-- 715f6da input helpers: decide existence from HA's helper collection, not state
-- 7b3be39 Merge pull request #8 from Matchlighter/claude/sensor-non-numeric-state-class
-- ab40406 Sensor: omit default state_class for non-numeric device classes
-- 352daae Merge pull request #5 from Matchlighter/claude/zen-thompson-8htkki-start-app
-- 8845b03 Merge pull request #6 from Matchlighter/claude/sleepy-allen-8asit9
-- 91121c1 Merge pull request #4 from Matchlighter/claude/zen-thompson-8htkki
-- 81cd5e4 Merge branch 'master' into claude/sleepy-allen-8asit9
-- dda3684 Merge branch 'master' into claude/zen-thompson-8htkki-start-app
-- 26e47c0 Merge branch 'master' into claude/zen-thompson-8htkki
-- 49b7215 Merge pull request #7 from Matchlighter/claude/ci-workflow
-- 3529c02 Move CI workflow to its own PR
-- 83a3a27 Add PR CI workflow (typecheck + tests, least-privilege)
-- e67ae7c Add PR CI workflow (typecheck + tests, least-privilege)
-- 6bd006b startApplication(id, config): start an app that is not in the config file
-- c2000d1 Disable synchronous host APIs in app code by default
-- 980744f Host packages: load packages matched by hosted_modules in the host
+- 4d2b579 bump version
+- 347474a Merge branch 'feat/config-imports' into 'master'
+- 084d0ff Let config files import other config files
+- 1cabb3b Merge branch 'fix/restart-dead-app-on-config-change' into 'master'
+- fe5569d Restart dead/starting instances when their config entry changes

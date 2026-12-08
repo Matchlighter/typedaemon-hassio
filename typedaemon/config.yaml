@@ -37,6 +37,6 @@ options:
 schema:
   tailcat: bool
 name: TypeDaemon
-version: 0.7.0
+version: 0.7.1
 slug: typedaemon
 image: ghcr.io/matchlighter/typedaemon
