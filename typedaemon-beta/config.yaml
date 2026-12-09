@@ -9,15 +9,13 @@ arch:
 - armhf
 - armv7
 ingress: true
-ingress_port: 0
+ingress_port: 8099
 ingress_stream: true
 host_network: false
 ports:
-  80/tcp: 1980
   9000/tcp: 9000
   7722/tcp: null
 ports_description:
-  80/tcp: Web interface
   9000/tcp: Http interface/API
   7722/tcp: SSH (remote `td` / dev access). Disabled until a host port is set
 hassio_api: false
@@ -34,10 +32,8 @@ environment:
   TYPEDAEMON_CONFIG: /config/typedaemon
 options:
   tailcat: false
-  home_assistant_dashboard_integration: false
 schema:
   tailcat: bool
-  home_assistant_dashboard_integration: bool
 name: TypeDaemon (beta)
 version: 0.7.1
 slug: typedaemon-beta

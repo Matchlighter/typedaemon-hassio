@@ -11,6 +11,10 @@ The installation of this add-on is pretty straightforward and not different in c
 3. Find the TypeDaemon section and select the TypeDaemon addon
 4. Install it
 
+After the first start, TypeDaemon creates its config directory at `/config/typedaemon` (visible as `typedaemon/` in your Home Assistant config share) with a starter `typedaemon_config.ts` and example apps in `applications/`. Open the **TypeDaemon** panel in the sidebar for the admin dashboard.
+
+For the Home Assistant connection, add a `home_assistant` plugin to `typedaemon_config.ts`. See the [Home Assistant guide](https://github.com/Matchlighter/typedaemon/blob/master/docs/guides/home-assistant.md).
+
 ## Configuration
 
 **Note**: _Remember to restart the add-on when the configuration is changed._
@@ -27,6 +31,15 @@ Example add-on configuration:
 
 Reach TypeDaemon's SSH server (used by `td` and remote development) through a [tailcat](https://github.com/tailscale/tailcat) tunnel, with no open port. Restart the add-on after changing. The tailcat address is written to `typedaemon/.typedaemon/connection_params`; anyone with it can reach SSH (the login key is still required), so keep it private.
 
-### Option: SSH port
+## Network
 
-Port `7722` (SSH) is disabled by default. Set a host port in the add-on's Network section to reach it directly (then use `TD_SSH_HOST=host:port` with `td`).
+| Port | Default host port | Purpose |
+| --- | --- | --- |
+| `9000/tcp` | `9000` | The `http` plugin: HTTP routes and API served by your apps. |
+| `7722/tcp` | disabled | SSH, for the `td` CLI and remote development. Set a host port in the add-on's Network section to reach it directly (then use `TD_SSH_HOST=host:port` with `td`). |
+
+The admin dashboard listens on port `8099` and is only reachable through Home Assistant's ingress proxy unless you set `dashboard.token` in your TypeDaemon config.
+
+## Companion integration
+
+Custom actions and stream cameras need the TypeDaemon integration in Home Assistant (Home Assistant 2024.6 or newer). Install it with HACS: add `https://github.com/Matchlighter/typedaemon` as a custom repository of type *Integration*, download *TypeDaemon*, restart Home Assistant, then add it under Settings > Devices & Services.
